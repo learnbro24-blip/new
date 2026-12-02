@@ -1,0 +1,11 @@
+{"date":"02.12.2026 · Ср","headline":"<em>47</em> показів<br>за 7 годин","subhead":"Пост про корпоративну картку для AI-агента вийшов вручну о 10:01. ER 6,38%, учора зранку було 1,41%.",
+"kpis":[{"label":"Покази LinkedIn","value":47,"prev":399},{"label":"Охоплення","value":28,"prev":261},{"label":"Коментарі","value":2,"prev":6},{"label":"Реакції","value":1,"prev":4}],
+"trend":[{"l":"26.11","v":210},{"l":"27.11","v":349},{"l":"28.11","v":162},{"l":"29.11","v":159},{"l":"30.11","v":194},{"l":"01.12","v":399},{"l":"02.12","v":47,"today":true}],
+"insight":"Учорашні 399 показів зібрали два пости за півтори доби, сьогоднішній мав 7 годин. Середнє за 7 днів: 217 показів. Пости з пакета дня Buffer не бачить.",
+"posts":[{"channel":"LinkedIn","time":"10:01","hook":"Would you give an AI agent your company card?","impressions":47,"reach":28,"reactions":1,"comments":2,"er":"6,38","note":"Опубліковано вручну, Buffer підтягнув пост з мережі."},
+{"channel":"X","time":"10:00","hook":"would you give an ai agent your company card?","impressions":0,"reach":null,"reactions":0,"comments":0,"er":"0","note":"Buffer оновив дані X о 10:21, через 21 хв після виходу. Цифри неповні."},
+{"channel":"Пакет дня · L1 X1 L2 X2","time":"09:45 / 16:30","hook":"Ліміти OpenAI і Binance All Finance","impressions":null,"reach":null,"reactions":null,"comments":null,"er":null,"note":"У Buffer не видно. Вручну, метрик немає."}],
+"queueLabel":"Пакет на завтра",
+"queue":[{"day":"Чт 03.12 · пакет L1 X1 L2 X2","status":"буде о 08:41","ok":true}],
+"next":"Для цифр ручних постів потрібне джерело: аналітика LinkedIn і X вручну або скрін.",
+"source":"Джерело: Buffer, дані на 17:18"}
