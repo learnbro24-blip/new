@@ -1,79 +1,10 @@
 [
- {
-  "file": "2026-12-04-l1-agent-mandate",
-  "rubric": "Agent payments",
-  "month": "Dec 2026",
-  "title": [
-   [
-    "Whoever"
-   ],
-   [
-    "designs"
-   ],
-   [
-    "the"
-   ],
-   [
-    "mandate"
-   ],
-   [
-    "owns",
-    1
-   ],
-   [
-    "the",
-    1
-   ],
-   [
-    "risk.",
-    1
-   ]
-  ],
-  "stats": [
-   [
-    "16x",
-    "Cashfree agent checkout since April"
-   ],
-   [
-    "100+",
-    "Agents live on Cashfree Wallet"
-   ]
-  ],
-  "source": "American Banker, Asia Fintech"
- },
- {
-  "file": "2026-12-04-l2-finland-igaming",
-  "rubric": "iGaming",
-  "month": "Dec 2026",
-  "title": [
-   [
-    "The"
-   ],
-   [
-    "licence"
-   ],
-   [
-    "is"
-   ],
-   [
-    "table",
-    1
-   ],
-   [
-    "stakes.",
-    1
-   ]
-  ],
-  "stats": [
-   [
-    "25",
-    "Online licences granted in Finland"
-   ],
-   [
-    "22%",
-    "Tax on gross gaming revenue"
-   ]
-  ],
-  "source": "Casinos.com, Finnish ministry"
- }
+ {"file":"2026-12-07-l1-token-deflation","rubric":"AI unit economics","month":"Dec 2026",
+  "title":[["Cheaper"],["tokens"],["move"],["the"],["problem"],["to",1],["proof.",1]],
+  "stats":[["-10.6%","Price per token, week to Nov 27"],["+8.1%","Token demand, same week"]],
+  "source":"Ramp, Eric Glyman via Yahoo Finance"},
+ {"file":"2026-12-07-l2-dc-igaming","rubric":"iGaming","month":"Dec 2026",
+  "title":[["The"],["regulator"],["is"],["your"],["first",1],["user.",1]],
+  "stats":[["$15M","Yearly tax the D.C. bill promised"],["115K","Monthly D.C. visits to offshore casinos"]],
+  "source":"Casino.org, Sports Betting Alliance"}
 ]
