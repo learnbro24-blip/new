@@ -1,10 +1,10 @@
 [
- {"file":"2026-12-07-l1-token-deflation","rubric":"AI unit economics","month":"Dec 2026",
-  "title":[["Cheaper"],["tokens"],["move"],["the"],["problem"],["to",1],["proof.",1]],
-  "stats":[["-10.6%","Price per token, week to Nov 27"],["+8.1%","Token demand, same week"]],
-  "source":"Ramp, Eric Glyman via Yahoo Finance"},
- {"file":"2026-12-07-l2-dc-igaming","rubric":"iGaming","month":"Dec 2026",
-  "title":[["The"],["regulator"],["is"],["your"],["first",1],["user.",1]],
-  "stats":[["$15M","Yearly tax the D.C. bill promised"],["115K","Monthly D.C. visits to offshore casinos"]],
-  "source":"Casino.org, Sports Betting Alliance"}
+ {"file":"2026-12-08-l1-euro-stablecoins","rubric":"Stablecoins","month":"Dec 2026",
+  "title":[["MiCA"],["solved"],["the"],["licence."],["Not",1],["demand.",1]],
+  "stats":[["95%+","USDC share of observable EU e-money token market cap"],["~1%","Euro tokens, with 24 of 45 EU tokens in euro"]],
+  "source":"European Banking Authority, Dec 1, 2026"},
+ {"file":"2026-12-08-l2-maine-igaming","rubric":"iGaming","month":"Dec 2026",
+  "title":[["Small"],["states"],["are"],["cheap",1],["rehearsals.",1]],
+  "stats":[["18%","Maine tax on online casino revenue"],["$500K","Bond per iGaming licence"]],
+  "source":"Maine Gambling Control Unit via SBC Americas"}
 ]
