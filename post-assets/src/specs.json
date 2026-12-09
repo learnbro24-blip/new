@@ -1,10 +1,8 @@
 [
- {"file":"2026-12-08-l1-euro-stablecoins","rubric":"Stablecoins","month":"Dec 2026",
-  "title":[["MiCA"],["solved"],["the"],["licence."],["Not",1],["demand.",1]],
-  "stats":[["95%+","USDC share of observable EU e-money token market cap"],["~1%","Euro tokens, with 24 of 45 EU tokens in euro"]],
-  "source":"European Banking Authority, Dec 1, 2026"},
- {"file":"2026-12-08-l2-maine-igaming","rubric":"iGaming","month":"Dec 2026",
-  "title":[["Small"],["states"],["are"],["cheap",1],["rehearsals.",1]],
-  "stats":[["18%","Maine tax on online casino revenue"],["$500K","Bond per iGaming licence"]],
-  "source":"Maine Gambling Control Unit via SBC Americas"}
+ {"file":"2026-12-09-l1-openai-flat-revenue","month":"Dec 2026","rubric":"AI pricing","source":"Wall Street Journal via TechCrunch, Dec 4, 2026",
+  "stats":[["~$50B","OpenAI annualized revenue, flat for two months"],["$3B","Ad run rate, measured on one day"]],
+  "title":[["Models"],["win"],["benchmarks."],["Pricing",1],["wins",1],["quarters.",1]]},
+ {"file":"2026-12-09-l2-austria-igaming","month":"Dec 2026","rubric":"iGaming","source":"CasinoBeats, NEXT.io, Dec 2026",
+  "stats":[["45%","Proposed tax on Austrian online GGR"],["€250","Weekly net deposit limit, players 18 to 26"]],
+  "title":[["The"],["caps"],["write"],["the"],["P&L.",1]]}
 ]
