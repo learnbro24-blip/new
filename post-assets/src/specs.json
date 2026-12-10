@@ -1,8 +1,8 @@
 [
- {"file":"2026-12-09-l1-openai-flat-revenue","month":"Dec 2026","rubric":"AI pricing","source":"Wall Street Journal via TechCrunch, Dec 4, 2026",
-  "stats":[["~$50B","OpenAI annualized revenue, flat for two months"],["$3B","Ad run rate, measured on one day"]],
-  "title":[["Models"],["win"],["benchmarks."],["Pricing",1],["wins",1],["quarters.",1]]},
- {"file":"2026-12-09-l2-austria-igaming","month":"Dec 2026","rubric":"iGaming","source":"CasinoBeats, NEXT.io, Dec 2026",
-  "stats":[["45%","Proposed tax on Austrian online GGR"],["€250","Weekly net deposit limit, players 18 to 26"]],
-  "title":[["The"],["caps"],["write"],["the"],["P&L.",1]]}
+ {"file":"2026-12-10-l1-agent-meter","month":"Dec 2026","rubric":"AI pricing","source":"CIO, Dec 9, 2026",
+  "stats":[["$0.70-$3","Same invoice job, priced by task complexity"],["125%","Prepaid capacity where agents switch off"]],
+  "title":[["Show"],["the"],["meter"],["before",1],["the",1],["bill.",1]]},
+ {"file":"2026-12-10-l2-stripe-payouts","month":"Dec 2026","rubric":"Payments","source":"The Defiant, Dec 9",
+  "stats":[["51","Local currencies for stablecoin-funded bank payouts, up from 9"],["0","Crypto wallets the recipient needs"]],
+  "title":[["The"],["best"],["stablecoin"],["hides",1],["itself.",1]]}
 ]
