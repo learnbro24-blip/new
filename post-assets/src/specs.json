@@ -1,5 +1,8 @@
 [
-{"file":"w49-d3-usage-limits","rubric":"AI pricing","month":"Dec 2026","title":[["A"],["usage"],["limit"],["is"],["a"],["pricing",1],["decision.",1]],"stats":[["40%","Faster Astra limits after bug fix"],["1","Banked reset for every paid plan"]],"source":"TechCrunch, BleepingComputer"},
-{"file":"w49-d4-stablecoin-rails","rubric":"Stablecoins · MiCA","month":"Dec 2026","title":[["Rails"],["are"],["solved."],["Product",1],["is",1],["not.",1]],"stats":[["30","EEA countries, one licence"],["10M+","Users across 600+ apps"]],"source":"Transak, Crowdfund Insider"},
-{"file":"w49-d5-agent-mandate","rubric":"Agent payments","month":"Dec 2026","title":[["Whoever"],["designs"],["the"],["mandate"],["owns",1],["the",1],["risk.",1]],"stats":[["16x","Cashfree agent checkout since April"],["100+","Agents live on Cashfree Wallet"]],"source":"American Banker, Asia Fintech"}
+ {"file":"2026-12-11-l1-agent-liability","month":"Dec 2026","rubric":"AI agents","source":"Reuters, Dec 7, 2026",
+  "stats":[["4","Big US banks shifting AI agent risk to customers"],["Nov 24","Wells Fargo terms: customer solely responsible"]],
+  "title":[["Who"],["pays"],["when"],["the",1],["agent",1],["errs?",1]]},
+ {"file":"2026-12-11-l2-sec-haircut","month":"Dec 2026","rubric":"Crypto markets","source":"SEC, Dec 8, 2026",
+  "stats":[["2%","Haircut for GENIUS Act payment stablecoins"],["20%","Haircut for crypto traded on 3+ regulated venues"]],
+  "title":[["Capital"],["rules"],["pick"],["the",1],["listings.",1]]}
 ]
