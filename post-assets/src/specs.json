@@ -1,5 +1,4 @@
 [
-{"file":"w49-d3-usage-limits","rubric":"AI pricing","month":"Dec 2026","title":[["A"],["usage"],["limit"],["is"],["a"],["pricing",1],["decision.",1]],"stats":[["40%","Faster Astra limits after bug fix"],["1","Banked reset for every paid plan"]],"source":"TechCrunch, BleepingComputer"},
-{"file":"w49-d4-stablecoin-rails","rubric":"Stablecoins · MiCA","month":"Dec 2026","title":[["Rails"],["are"],["solved."],["Product",1],["is",1],["not.",1]],"stats":[["30","EEA countries, one licence"],["10M+","Users across 600+ apps"]],"source":"Transak, Crowdfund Insider"},
-{"file":"w49-d5-agent-mandate","rubric":"Agent payments","month":"Dec 2026","title":[["Whoever"],["designs"],["the"],["mandate"],["owns",1],["the",1],["risk.",1]],"stats":[["16x","Cashfree agent checkout since April"],["100+","Agents live on Cashfree Wallet"]],"source":"American Banker, Asia Fintech"}
+ {"file":"2026-12-14-l1-quantum-migration","month":"Dec 2026","rubric":"Crypto exchanges","source":"Coinbase via Decrypt, Cointelegraph","stats":[["Jan 19","All stored Bitcoin quantum-resistant"],["3M BTC","Held for customers, Sep 30"]],"title":[["The"],["best"],["migration"],["is",1],["the",1],["one",1],["nobody",1],["sees.",1]]},
+ {"file":"2026-12-14-l2-deposit-kill-switch","month":"Dec 2026","rubric":"iGaming · AML","source":"AUSTRAC, Federal Court of Australia","stats":[["A$185M","Penalty for Entain's Australian arm"],["20+","Deposit methods without adequate controls"]],"title":[["Every"],["deposit"],["method"],["needs"],["a",1],["kill",1],["switch.",1]]}
 ]
